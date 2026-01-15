@@ -1,0 +1,181 @@
+{
+  "heading": "SE6_Evaluating Algebraic Expressions",
+  "topics": [
+    {
+      "heading": "Evaluating Algebraic Expressions",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "If y = 2, find the value of the expression 2y + 7",
+    "options": [
+      { "text": "12" },
+      { "text": "10" },
+      { "text": "13" },
+      { "text": "11" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Evaluate for z = 3: 2(z+9)",
+    "options": [
+      { "text": "36" },
+      { "text": "38" },
+      { "text": "24" },
+      { "text": "91" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Work out an expression for the total length and evaluate it for z = 2.",
+    "options": [
+      { "text": "Expression: 8z +9, Length = 25" },
+      { "text": "Expression: 12z, Length = 24" },
+      { "text": "Expression: 9z + 6, Length = 24" },
+      { "text": "Expression: 10z - 6, Length = 24" }
+    ],
+        "image":"./assests/images/option/4.png",
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Evaluate for y = 3x, where x = 2: 3xy + 3",
+    "options": [
+      { "text": "40" },
+      { "text": "39" },
+      { "text": "24" },
+      { "text": "20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "If a = 3, b = 2, find the value of 2a² + 3ab",
+    "options": [
+      { "text": "36" },
+      { "text": "35" },
+      { "text": "32" },
+      { "text": "30" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "If l = 1 and m = n = 2, evaluate the expression <br><img src='./assests/images/option/3.png' width='15%'/><br> ",
+    "options": [
+      { "text": "11" },
+      { "text": "5" },
+      { "text": "9" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Evaluate a(b + c)² for a = 2, b = 2 and c = 1",
+    "options": [
+      { "text": "16" },
+      { "text": "17" },
+      { "text": "18" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Let x = -2, y = 4, and z = -6. Which expression equals -26?",
+    "options": [
+      { "text": "Only P" },
+      { "text": "Q and R" },
+      { "text": "Only R" },
+      { "text": "None of them" }
+    ],
+        "image":"./assests/images/option/7.png",
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "If x = 1 and y = ⅓, find 2x + 3y",
+    "options": [
+      { "text": "2" },
+      { "text": "25" },
+      { "text": "3" },
+      { "text": "52" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Simplify and then solve for x = 2: <br><img src='./assests/images/option/5.png' width='20%'/><br> ",
+    "options": [
+      { "text": "0" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Evaluate the polynomial for x = 1 and y = –3,<br> 4(x + 2y – 5)",
+    "options": [
+      { "text": "–40" },
+      { "text": "40" },
+      { "text": "–8" },
+      { "text": "–16" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Evaluate for y = 3x, where x = –2:<br> 2xy + 7",
+    "options": [
+      { "text": "–11" },
+      { "text": "–5" },
+      { "text": "–31" },
+      { "text": "31" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "If a = –1, b = 4, find the value of 3a² – 2ab.",
+    "options": [
+      { "text": "11" },
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Let x = 3, y = –2, and z = 5.<br> Which expression equals –1?",
+    "options": [
+      { "text": "Only R" },
+      { "text": "Only P" },
+      { "text": "S and T" },
+      { "text": "None of them" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 15,
+    "question": "If p = 2, q = –4, r = –5.<br> Which expression equals –13?",
+    "options": [
+      { "text": "V and X" },
+      { "text": "Only Y" },
+      { "text": "X and Z" },
+      { "text": "Only V" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  }
+]
+
+
+    }
+  ]
+}
